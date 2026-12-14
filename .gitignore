@@ -39,3 +39,11 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Local submission artifacts sent separately
+/conversation-export.md
+/session.json
+/sesja-ai.md
+/sesja-ai.json
+/demo-android*.mp4
+/untitled.webm
